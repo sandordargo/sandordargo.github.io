@@ -14,7 +14,7 @@ __In order to succeed you have to spend your time on what really matters to you_
 
 I think I've understood this for quite some time. I've been using schedules, agendas and task lists for long years. I was more or less following them, but more or less is usually not enough. I knew I could do better, but I didn't know how. 
 
-I read a few times about the [pomodoro technique](https://lifehacker.com/productivity-101-a-primer-to-the-pomodoro-technique-1598992730), but never really felt the urge to try it. Then I came across [Soft Skills: The software developer's life manual](http://amzn.to/2CmrCXb) by John Sonmez and [simpleprogrammer.com](https://simpleprogrammer.com). I don't remember exactly where he mentioned this, but he said that he tried pomodoro once, but didn't really like it. Then a friend of his convinced him to give it a try once more, but this time strictly following the rules. John resisted for some time, but then he gave in. He tried it and guess what?! The pomodoro technique combined with some tools totally changed the way he worked. This resistance, this fear of new things was so human that it really resonated with me. I said I also give it a try.
+I read a few times about the [pomodoro technique](https://www.pomodorotechnique.com), but never really felt the urge to try it. Then I came across [Soft Skills: The software developer's life manual](http://amzn.to/2CmrCXb) by John Sonmez and [simpleprogrammer.com](https://simpleprogrammer.com). I don't remember exactly where he mentioned this, but he said that he tried pomodoro once, but didn't really like it. Then a friend of his convinced him to give it a try once more, but this time strictly following the rules. John resisted for some time, but then he gave in. He tried it and guess what?! The pomodoro technique combined with some tools totally changed the way he worked. This resistance, this fear of new things was so human that it really resonated with me. I said I also give it a try.
 
 So about half a year ago I started to deploy a systematic approach for designing my workdays and weeks. In the explanation, I'm going to follow a bottom-up approach.
 
@@ -93,13 +93,13 @@ There is a very interesting exercise related to this technique. You take one of 
 
 ## Summing it up
 
-As you can see I try to live my life in a planned, scheduled way so that I can the distractions minimal. I use the [pomodoro technique](https://lifehacker.com/productivity-101-a-primer-to-the-pomodoro-technique-1598992730) in order to limit the interruptions on the low level and I organise the tomatoes with the help on [Kanbanflow](https://kanbanflow.com) so that I know what task comes after the other.
+As you can see I try to live my life in a planned, scheduled way so that I can the distractions minimal. I use the [pomodoro technique](https://www.pomodorotechnique.com) in order to limit the interruptions on the low level and I organise the tomatoes with the help on [Kanbanflow](https://kanbanflow.com) so that I know what task comes after the other.
 
 In order that my tasks make sense I dedicate one pomodoro each week to reflect on my goals and to see what should come next. It helps to remove distractions from my long-term perspectives and to keep up my motivation by slicing big goals into smaller ones. And actually like that by the time you achieve a goal, you have the next one right in front of your eyes, so you limit the chance of an ["after success depression and a burnout"](https://simpleprogrammer.com/programmer-dont-wanna-do-this/).
 
 ## Call for action
 
-In order to boost your productivity, explore the [pomodor techinque](https://lifehacker.com/productivity-101-a-primer-to-the-pomodoro-technique-1598992730) and start using it immediately.
+In order to boost your productivity, explore the [pomodoro technique](https://www.pomodorotechnique.com) and start using it immediately.
 Once you start enjoying and valuing uninterrupted chunks of work, think about what you want to achieve with the extra time you have. Try the tools and techniques I described:
 * [Kanbanflow](https://kanbanflow.com) to organize your tasks
 * Build a bucket list to know what you want in your life
